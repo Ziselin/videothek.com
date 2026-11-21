@@ -1,5 +1,7 @@
 # Changelog
 
+- Das Aktionsmenü des festen Filmarchivs bietet anstelle der deaktivierten Löschfunktion nun „Leeren“. Die Aktion verwendet dieselbe Gedrückt-halten-Sicherung und Fortschrittsdarstellung wie das Löschen eines Projekts, entfernt aber ausschließlich die Filme aus dem Filmarchiv und lässt den geschützten Systemordner bestehen.
+
 - Nur noch das lokal angelegte Filmarchiv mit der festen System-ID `projekt-filmarchiv` ist geschützt. Alte importierte Projekte wie „Filmarchiv (Import)“, die noch ein historisches `systemProject: "film-archive"` tragen, werden beim Start automatisch entsperrt und lassen sich anschließend umbenennen, verschieben, zusammenführen oder löschen; ihre Filme und übrigen Projektdaten bleiben unverändert.
 
 - Projektdateien transportieren keine internen System- oder Wartungskennzeichen mehr. Beim Import werden solche reservierten Felder zusätzlich aus älteren Exporten entfernt – auch aus Projekten, die Bestandteil einer Playlist-Datei sind. Eine exportierte und erneut importierte Kopie des automatischen Filmarchivs ist damit ein normales, verschiebbares und löschbares Projekt und kann in das echte lokale Filmarchiv zusammengeführt werden; Filme, Fassungen und reguläre Projektmetadaten bleiben vollständig erhalten.

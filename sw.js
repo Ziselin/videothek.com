@@ -1,4 +1,4 @@
-const CACHE_NAME="neon-v-shell-20261121-3";
+const CACHE_NAME="neon-v-shell-20261121-4";
 const SHELL_ASSETS=[
   "./",
   "./videothek.css?v=20261023-2",
@@ -12,7 +12,7 @@ const SHELL_ASSETS=[
   "./videothek-reference-catalog.js?v=20260914-3",
   "./videothek-import.js?v=20260927-4",
   "./videothek-storage.js?v=20261015-20",
-  "./videothek.js?v=20261121-355",
+  "./videothek.js?v=20261121-356",
   "./videothek-auto-projects.js?v=20261023-6",
   "./videothek-global-works.js?v=20261015-1",
   "./videothek-shared-editions.js?v=20261015-1",
