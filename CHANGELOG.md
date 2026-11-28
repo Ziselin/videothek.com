@@ -1,5 +1,7 @@
 # Changelog
 
+- Direkt importierte Filmarchive und Projekte erhalten unabhängig vom Datei- oder Exportnamen den neutralen Standardnamen `Import TT.MM.JJJJ`. Weitere Importe am selben Tag werden eindeutig als `(2)`, `(3)` usw. ergänzt; spezialisierte Playlist- und Google-Importe behalten ihre eigenen Benennungsregeln.
+
 - Das Aktionsmenü des festen Filmarchivs bietet anstelle der deaktivierten Löschfunktion nun „Leeren“. Die Aktion verwendet dieselbe Gedrückt-halten-Sicherung und Fortschrittsdarstellung wie das Löschen eines Projekts, entfernt aber ausschließlich die Filme aus dem Filmarchiv und lässt den geschützten Systemordner bestehen.
 
 - Nur noch das lokal angelegte Filmarchiv mit der festen System-ID `projekt-filmarchiv` ist geschützt. Alte importierte Projekte wie „Filmarchiv (Import)“, die noch ein historisches `systemProject: "film-archive"` tragen, werden beim Start automatisch entsperrt und lassen sich anschließend umbenennen, verschieben, zusammenführen oder löschen; ihre Filme und übrigen Projektdaten bleiben unverändert.
